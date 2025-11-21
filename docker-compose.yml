@@ -8,4 +8,7 @@ services:
       - .env
     volumes:
       - ./temp/dict:/app/temp/dict
+      - ${FRAMEWORK_PATH}:/app/vamos_evaluation_framework
+      - ./:/app/basyx-pdf-to-aas
+
     command: ["--host", "0.0.0.0"]
